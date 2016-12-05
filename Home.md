@@ -1,1 +1,1 @@
-Welcome to the cytominr wiki!
+Welcome to the cytominer wiki!
