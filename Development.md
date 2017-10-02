@@ -23,7 +23,7 @@
 
 # Lint
 
-1. Lint the package and :
+1. Lint the package:
     ```
     lintr::lint_package()
     ```
