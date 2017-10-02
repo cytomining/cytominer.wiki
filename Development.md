@@ -21,6 +21,15 @@
     devtools::install_dev_deps(".")
     ```
 
+# Lint
+
+1. Lint the package and :
+    ```
+    lintr::lint_package()
+    ```
+1. Address warnings
+1. Iterate until no warnings
+
 # Test
 
 1. Test the package  (or using the RStudio shortcut for your OS):
