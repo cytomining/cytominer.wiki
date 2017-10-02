@@ -5,7 +5,7 @@
 * [RStudio](https://www.rstudio.com/)
 * [Git](https://git-scm.com/download/)
 
-## Pip
+## Setup
 1. Fork the [cytominer repository](https://github.com/cytomining/cytominer/)
 1. Clone the project:
     ```
@@ -21,7 +21,7 @@
     devtools::install_dev_deps(".")
     ```
 
-# Tests
+# Test
 
 1. Test the package  (or using the RStudio shortcut for your OS):
     ```
@@ -30,6 +30,17 @@
 1. To test a specific file (e.g. `test-aggregate.R`):
     ```
     devtools::test(filter = "aggregate")
+    ```
+
+# Document
+
+1. Build the documentation (or using the RStudio shortcut for your OS):
+    ```
+    devtools::document()
+    ```
+1. (Optional) Build the pkgdown website:
+    ```
+    pkgdown::build_site()
     ```
 
 # Build
@@ -48,15 +59,4 @@
 1. Check the package (or using the RStudio shortcut for your OS):
     ```
     devtools::check()
-    ```
-
-# Documentation
-
-1. Build the documentation (or using the RStudio shortcut for your OS):
-    ```
-    devtools::document()
-    ```
-1. (Optional) Build the pkgdown website:
-    ```
-    pkgdown::build_site()
     ```
