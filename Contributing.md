@@ -41,12 +41,43 @@ aggregate <- function(population, variables, strata,
 
 `univariate` is a boolean specifying whether the aggregation function is univariate or multivariate.
 
+### Example
+
+```R
+population <- tibble::data_frame(
+   Metadata_group = c("control", "control", "control", "control",
+                      "experiment", "experiment", "experiment",
+                      "experiment"),
+   Metadata_batch = c("a", "a", "b", "b", "a", "a", "b", "b"),
+   AreaShape_Area = c(10, 12, 15, 16, 8, 8, 7, 7)
+ )
+variables <- c("AreaShape_Area")
+strata <- c("Metadata_group", "Metadata_batch")
+aggregate(population, variables, strata, operation = "mean")
+```
+
 ## Normalize
 Normalize observation variables based on the specified normalization method.
 
 ```R
 normalize <- function(population, variables, strata, sample,
                       operation = "standardize", ...) { ... }
+```
+
+### Example
+
+```R
+suppressMessages(suppressWarnings(library(magrittr)))
+population <- tibble::data_frame(
+   Metadata_group = c("control", "control", "control", "control",
+                      "experiment", "experiment", "experiment", "experiment"),
+   Metadata_batch = c("a", "a", "b", "b", "a", "a", "b", "b"),
+   AreaShape_Area = c(10, 12, 15, 16, 8, 8, 7, 7)
+ )
+variables <- c('AreaShape_Area')
+strata <- c('Metadata_batch')
+sample <- population %>% dplyr::filter(Metadata_group == 'control')
+cytominer::normalize(population, variables, strata, sample, operation = "standardize")
 ```
 
 ## Transform
@@ -57,6 +88,17 @@ transform <- function(population, variables,
                       operation = "generalized_log", ...) { ... }
 ```
 
+### Example
+
+```R
+population <- tibble::data_frame(
+   Metadata_Well = c("A01", "A02", "B01", "B02"),
+   Intensity_DNA = c(8, 20, 12, 32)
+ )
+variables <- c("Intensity_DNA")
+transform(population, variables, operation = "generalized_log")
+```
+
 ## Variable select
 Select observation variables based on the specified variable selection method.
 
@@ -64,4 +106,24 @@ Select observation variables based on the specified variable selection method.
 variable_select <- function(population, variables,
                             sample = NULL,
                             operation = "variance_threshold", ...) { ... }
+```
+
+### Example
+
+```R
+suppressMessages(suppressWarnings(library(magrittr)))
+population <- tibble::data_frame(
+   x = rnorm(100),
+   y = rnorm(100)/1000
+ )  
+population %<>% dplyr::mutate(z = x + rnorm(100) / 10)
+sample <- population %>% dplyr::slice(1:30) 
+variables <- c("x", "y", "z")
+operation <- "correlation_threshold"
+cor(sample)
+
+# `x` and `z` are highly correlated; one of them will be removed
+head(population)
+futile.logger::flog.threshold(futile.logger::ERROR)
+variable_select(population, variables, sample, operation) %>% head()
 ```
