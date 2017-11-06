@@ -6,7 +6,7 @@ You can contribute to `cytominer` through GitHub issues and pull requests.
 
 If you have a proposal for new functionality for `cytominer` and would like to discuss it with the team, please [file an issue](https://github.com/cytomining/cytominer/issues/new) describing the feature you would like to see implemented. We're happy to discuss it with you. 
 
-Additionally, we encourage you to file an issue to report broken or unexpected functionality (a.k.a., "bugs"). Please include information such as the versions of `cytominer` and R you use, and provide steps to reproduce the behavior. Sometimes this includes generating small data sets. If necessary, you can share them with us via services like Dropbox and Google Drive.
+Additionally, we encourage you to [file an issue](https://github.com/cytomining/cytominer/issues/new) to report broken or unexpected functionality (a.k.a., "bugs"). Please include information such as the versions of `cytominer` and R you use, and provide steps to reproduce the behavior. Sometimes this includes generating small data sets. If necessary, you can share them with us via services like Dropbox and Google Drive.
 
 ## Pull requests
 
