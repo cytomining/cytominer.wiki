@@ -1,6 +1,8 @@
 # Extending cytominer
 
-`cytominer` defines several high-level functions for manipulating profiling data: `aggregate`, `normalize`, `transform`, and `variable_select`. 
+`cytominer` defines several high-level functions for manipulating profiling data: `aggregate`, `normalize`, `transform`, and `variable_select`. Each function accepts a consistent set of parameters: `population`, `variables`, and `operation`. The `operation` parameter allows the user to specify an exact operation to apply to their data. For example, `"standardize"` is an `operation` that can be applied by the `normalize` function. You can read more about these parameters, and the functions and view their signatures in the sections below.
+
+When extending `cytominer`, it is important to consider which of the four functions the new operation belongs to. You should define the new operation in a new file (`R/new_operation.R`), and extend its corresponding high-level function to support the operation. Generally, extending a high-level function to support a new operation is straightforward; look for an `if` block which cases on the `operation` string and add a case for the new operation. Be sure to document the new operation and also list it as an option in the corresponding high-level function's `operation` documentation.
 
 ## Parameters
 |variable |description |
