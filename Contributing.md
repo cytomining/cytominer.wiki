@@ -10,7 +10,7 @@ Additionally, we encourage you to [file an issue](https://github.com/cytomining/
 
 ## Pull requests
 
-If you have a feature you have implemented for `cytominer` that you would like to add to the project, please [create a pull request](https://github.com/cytomining/cytominer/pulls) and we'll work with you to incorporate your addition. Please read the section below on [extending cytominer](#extending-cytominer) and ensure your addition meets the specification and follows [this basic style guide](http://r-pkgs.had.co.nz/r.html#style).
+If you have a feature you have implemented for `cytominer` that you would like to add to the project, please [create a pull request](https://github.com/cytomining/cytominer/pulls) and we'll work with you to incorporate your addition. Please read the section below on [extending cytominer](#extending-cytominer) and ensure your addition meets the specification and follows [this style guide](http://style.tidyverse.org/).
 
 # Extending cytominer
 
