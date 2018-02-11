@@ -1,0 +1,1 @@
+Follow instructions here http://r-pkgs.had.co.nz/check.html
