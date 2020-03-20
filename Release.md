@@ -1,1 +1,1 @@
-Follow instructions here http://r-pkgs.had.co.nz/check.html
+Follow instructions here https://r-pkgs.org/release.html
