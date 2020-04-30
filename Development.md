@@ -21,13 +21,22 @@
     devtools::install_dev_deps(".")
     ```
 
-# Styler
+# Style
 
-1. Run styler on the package:
-    ```
-    styler::style_pkg()
-    ```
+1. Style the package:
+   ```
+   styler::style_pkg()
+   ```
 1. Verify the changes.
+
+# Lint
+
+1. Lint the package:
+    ```
+    lintr::lint_package()
+    ```
+1. Address warnings
+1. Iterate until no warnings
 
 # Test
 
