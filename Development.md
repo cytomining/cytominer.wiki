@@ -33,9 +33,10 @@
 # Lint
 
 1. Lint the package:
-    ```
-    lintr::lint_package()
-    ```
+   ```
+   install.packages("lintr")
+   lintr::lint_package()
+   ```
 1. Address warnings
 1. Iterate until no warnings
 
