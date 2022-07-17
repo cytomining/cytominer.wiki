@@ -25,6 +25,7 @@
 
 1. Style the package:
    ```
+   install.packages("styler")
    styler::style_pkg()
    ```
 1. Verify the changes.
